@@ -1,28 +1,39 @@
 # PPT Spark v2 — 다운로드 & 사용자 매뉴얼
 
 연구·학회·랩 세미나용 PowerPoint(`.pptx`) 자동 스타일링 & 학술 발표 스튜디오 **PPT Spark v2**의 공식 배포 페이지입니다.  
-별도의 Python 설치 없이 Windows에서 바로 실행할 수 있습니다.
+별도의 Python 설치 없이 **Windows와 macOS**에서 바로 실행할 수 있습니다.
 
 ![PPT Spark v2 메인 스튜디오](docs/images/01_studio_main.png)
 
 ---
 
-## 다운로드 (Windows 10 / 11)
+## 다운로드 (Windows & macOS)
 
 👉 **[최신 버전 다운로드 (Releases 페이지)](https://github.com/hjh90-gorogoro/ppt_spark_v2_release/releases/latest)**
 
-1. 위 링크에서 **`PPT_Spark_v2_Windows.zip`**을 내려받아 압축을 풉니다.
+### Windows (10 / 11)
+1. **`PPT_Spark_v2_Windows.zip`**을 내려받아 압축을 풉니다.
 2. 폴더 안의 **`PPT Spark v2.exe`**를 더블클릭해 실행합니다.
 3. 처음 실행 시 Windows *"PC 보호(SmartScreen)"* 파란 창이 뜨면 **`추가 정보` → `실행`**을 누르세요.
 
-> **참고**: 기본 변환, 2발표 분리, 화학식·표기 통일, LaTeX 수식, XRD 그래프, X–Y 산점도, QR 코드, BibTeX 참고문헌, 사전 점검은 **100% 오프라인·PowerPoint 없이도** 동작합니다. (`빠른 미리보기`, `PowerPoint로 그리기`, `PDF 저장`, `핸드아웃 PDF`, `연습 대본 PDF`는 Microsoft PowerPoint 설치 필요)
+### macOS (Apple Silicon M1~M4 / Intel)
+1. 사용 중인 Mac에 맞는 파일을 내려받아 압축을 풉니다:
+   - M1 / M2 / M3 / M4 Mac: **`PPT_Spark_v2_macOS_Apple_Silicon_arm64.zip`**
+   - Intel Mac: **`PPT_Spark_v2_macOS_Intel_x86_64.zip`**
+2. **`PPT Spark v2.app`**을 **응용 프로그램(`/Applications`)** 폴더로 끌어다 놓습니다.
+3. 처음 실행 시 보안 경고가 뜨면 터미널에서 아래 한 줄을 실행한 뒤 열어 주세요:
+   ```bash
+   xattr -cr "/Applications/PPT Spark v2.app"
+   ```
+
+> **참고**: 기본 변환, 2발표 분리, 화학식·표기 통일, LaTeX 수식, XRD 그래프, X–Y 산점도, QR 코드, BibTeX 참고문헌, 사전 점검은 **100% 오프라인·PowerPoint 없이도** 동작합니다. (`빠른 미리보기`, `PowerPoint로 그리기`, `PDF 저장`, `핸드아웃 PDF`, `연습 대본 PDF`는 Microsoft PowerPoint 설치 시 자동 연동)
 
 ---
 
 ## 사용자 매뉴얼
 
 - 📖 **[온라인 매뉴얼 바로 보기 (docs/MANUAL.md)](docs/MANUAL.md)** — 실제 화면 스크린샷과 전체 기능 가이드
-- 🖨️ 압축 파일 안의 `docs/PPT_Spark_v2_매뉴얼.html`을 브라우저에서 열고 `Ctrl+P`를 누르면 PDF 매뉴얼로도 저장할 수 있습니다.
+- 🖨️ 압축 파일 안의 `docs/PPT_Spark_v2_매뉴얼.html`을 브라우저에서 열고 `Ctrl+P` / `Cmd+P`를 누르면 PDF 매뉴얼로도 저장할 수 있습니다.
 
 ---
 
